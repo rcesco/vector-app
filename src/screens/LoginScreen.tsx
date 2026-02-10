@@ -38,11 +38,11 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
 
   return (
     <View style={styles.container}>
-      <StatusBar barStyle="light-content" backgroundColor={colors.backgroundSecondary} />
-      <LinearGradient
-        colors={gradients.header}
-        style={styles.header}
-      >
+      <StatusBar
+        barStyle="light-content"
+        backgroundColor={colors.backgroundSecondary}
+      />
+      <LinearGradient colors={gradients.header} style={styles.header}>
         <View style={styles.logoContainer}>
           <View style={styles.logoPlaceholder}>
             <Text style={styles.logoText}>V</Text>
@@ -85,7 +85,9 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
                 onChangeText={setPassword}
                 secureTextEntry
                 leftIcon="lock-closed-outline"
-                error={error && !password.trim() ? 'Campo obrigatório' : undefined}
+                error={
+                  error && !password.trim() ? 'Campo obrigatório' : undefined
+                }
               />
 
               {error && email.trim() && password.trim() && (
@@ -105,7 +107,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
           </View>
 
           <View style={styles.footer}>
-            <Text style={styles.footerText}>VecView © 2025</Text>
+            <Text style={styles.footerText}>Vector © 2026</Text>
             <Text style={styles.versionText}>v1.0.0</Text>
           </View>
         </ScrollView>
